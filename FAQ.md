@@ -15,3 +15,7 @@ I solved this problem by inventing "rough generators". Basically, I'm able to (a
 # Will this be updated past Minecraft 1.12.2?
 
 Yes, absolutely! However, I won't begin working on an update until the 1.12.2 version is stable enough for me to make a full release. Once I'm ready to update, I'll probably jump directly to whatever the newest version of the game is at that time.
+
+# I can't find Cubic Chunks v1188+! Where do I get it?
+
+Version 1188 and above are currently only available if you compile the mod from source, or download the `-all.jar` from [Jenkins](https://jenkins.daporkchop.net/job/OpenCubicChunks/job/CubicChunks/).
