@@ -2,7 +2,7 @@
 
 This is a known incompatibility with the Intel/AMD GPU drivers for Windows. Until I get access to hardware to test it on, your options are to either use Linux (which just works, since unlike Windows it doesn't go out of its way to be hostile to developers) or get a Nvidia card.
 
-Some older AMD drivers are known to work properly, but may not be compatible with your GPU.
+Some older AMD drivers (17.12.1) are known to work properly, but may not be compatible with your GPU.
 
 # Why is generation so slow?
 
