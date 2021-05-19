@@ -1,1 +1,1 @@
-Welcome to the FarPlaneTwo wiki!
+# [You're probably looking for the FAQ](https://github.com/PorkStudios/FarPlaneTwo/wiki/FAQ)
