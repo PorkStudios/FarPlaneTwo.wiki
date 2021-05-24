@@ -4,6 +4,8 @@ This is a known incompatibility with the Intel/AMD GPU drivers for Windows. Unti
 
 Some older AMD drivers (17.12.1) are known to work properly, but may not be compatible with your GPU.
 
+Update: for AMD users, a workaround is available [here](https://jenkins.daporkchop.net/job/PorkStudios/job/FarPlaneTwo/job/dev%252Famd-performance-workaround/) which may improve framerates a bit, but it still isn't perfect so don't expect a stable 60FPS.
+
 # Why is generation so slow?
 
 TL;DR: install [CubicWorldGen](https://www.curseforge.com/minecraft/mc-mods/cubicworldgen) and use the "Custom Cubic" world type, it's much faster.
