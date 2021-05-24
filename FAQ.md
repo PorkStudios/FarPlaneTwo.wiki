@@ -23,3 +23,5 @@ Most likely, yes.
 # I can't find Cubic Chunks v1188+! Where do I get it?
 
 Version 1188 and above are currently only available if you compile the mod from source, or download the `-all.jar` from [Jenkins](https://jenkins.daporkchop.net/job/OpenCubicChunks/job/CubicChunks/).
+
+Note that if you're on Windows, you should go into the Cubic Chunks config and disable `useShadowPagingIO` before opening a world, otherwise it will take forever to save.
