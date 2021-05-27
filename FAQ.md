@@ -18,6 +18,10 @@ I solved this problem by inventing "rough generators". Basically, I'm able to (a
 
 Yes, absolutely! However, I won't begin working on an update until the 1.12.2 version is stable enough for me to make a full release. Once I'm ready to update, I'll probably jump directly to whatever the newest version of the game is at that time.
 
+# Will this be ported to Fabric?
+
+I'm not sure yet. For more information, [see here](https://github.com/PorkStudios/FarPlaneTwo/issues/16#issuecomment-843987965).
+
 # Will this be backported to Minecraft 1.7.10?
 
 Most likely, yes.
