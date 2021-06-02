@@ -1,10 +1,6 @@
-# I have an Intel/AMD GPU, why is it not working?
+# I have an Intel GPU (integrated graphics), why is it not working?
 
-This is a known incompatibility with the Intel/AMD GPU drivers for Windows. Until I get access to hardware to test it on, your options are to either use Linux (which just works, since unlike Windows it doesn't go out of its way to be hostile to developers) or get a Nvidia card.
-
-Some older AMD drivers (17.12.1) are known to work properly, but may not be compatible with your GPU.
-
-Update: for AMD users, a workaround is available [here](https://jenkins.daporkchop.net/job/PorkStudios/job/FarPlaneTwo/job/dev%252Famd-performance-workaround/) which may improve framerates a bit, but it still isn't perfect so don't expect a stable 60FPS.
+This is a known incompatibility with the Intel GPU drivers for Windows. Until I get access to hardware to test it on, your options are to either use Linux (which just works, since unlike Windows it doesn't go out of its way to be hostile to developers) or get a Nvidia/AMD card.
 
 # Why is generation so slow?
 
