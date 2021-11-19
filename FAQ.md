@@ -14,13 +14,17 @@ I solved this problem by inventing "rough generators". Basically, I'm able to (a
 
 Yes, absolutely! However, I won't begin working on an update until the 1.12.2 version is stable enough for me to make a full release. Once I'm ready to update, I'll probably jump directly to whatever the newest version of the game is at that time.
 
+# Will this be backported to Minecraft 1.7.10?
+
+Yes.
+
+# Will this be updated/backported to Minecraft 1.x?
+
+Most likely, yes. I plan to support every version from 1.4.7 to *latest*. Ports to versions which Cubic Chunks supports will be prioritized.
+
 # Will this be ported to Fabric?
 
 I'm not sure yet. For more information, [see here](https://github.com/PorkStudios/FarPlaneTwo/issues/16#issuecomment-843987965).
-
-# Will this be backported to Minecraft 1.7.10?
-
-Most likely, yes.
 
 # I can't find Cubic Chunks v1188+! Where do I get it?
 
