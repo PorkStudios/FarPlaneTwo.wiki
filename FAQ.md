@@ -8,7 +8,7 @@ I solved this problem by inventing "rough generators". Basically, I'm able to (a
 
 # Will this be updated past Minecraft 1.12.2?
 
-Yes, absolutely! However, I won't begin working on an update until the 1.12.2 version is stable enough for me to make a full release. Once I'm ready to update, I'll probably jump directly to whatever the newest version of the game is at that time.
+Yes.
 
 # Will this be backported to Minecraft 1.7.10?
 
@@ -20,7 +20,7 @@ Yes.
 
 # Will this be updated/backported to Minecraft 1.x?
 
-Most likely, yes. Here's the full list of versions I currently plan to support:
+Most likely, yes. Here's the full list of versions I currently plan to eventually add support for:
 - 1.4.7
 - 1.6.4
 - 1.7.10
