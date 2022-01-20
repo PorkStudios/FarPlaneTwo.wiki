@@ -1,7 +1,3 @@
-# I have an Intel GPU (integrated graphics), why is it not working?
-
-This is a known incompatibility with the Intel GPU drivers for Windows. Until I get access to hardware to test it on, your options are to either use Linux (which just works, since unlike Windows it doesn't go out of its way to be hostile to developers) or get a Nvidia/AMD card.
-
 # Why is generation so slow?
 
 TL;DR: install [CubicWorldGen](https://www.curseforge.com/minecraft/mc-mods/cubicworldgen) and use the "Custom Cubic" world type, it's much faster.
@@ -18,16 +14,23 @@ Yes, absolutely! However, I won't begin working on an update until the 1.12.2 ve
 
 Yes.
 
-# Will this be updated/backported to Minecraft 1.x?
-
-Most likely, yes. I plan to support every version from 1.4.7 to *latest*. Ports to versions which Cubic Chunks supports will be prioritized.
-
 # Will this be ported to Fabric?
 
-I'm not sure yet. For more information, [see here](https://github.com/PorkStudios/FarPlaneTwo/issues/16#issuecomment-843987965).
+Yes.
+
+# Will this be updated/backported to Minecraft 1.x?
+
+Most likely, yes. Here's the full list of versions I currently plan to support:
+- 1.4.7
+- 1.6.4
+- 1.7.10
+- 1.8.9
+- 1.12.2
+- 1.16.4 (Forge+Fabric)
+- 1.17 (?) (Forge+Fabric) (only if cubic chunks releases on it)
+- 1.18.whatever (Forge+Fabric)
+- *Coming Soon:tm:* (Forge+Fabric)
 
 # I can't find Cubic Chunks v1188+! Where do I get it?
 
 Version 1188 and above are currently only available if you compile the mod from source, or download the `-all.jar` from [Jenkins](https://jenkins.daporkchop.net/job/OpenCubicChunks/job/CubicChunks/).
-
-Note that if you're on Windows, you should go into the Cubic Chunks config and disable `useShadowPagingIO` before opening a world, otherwise it will take forever to save.
